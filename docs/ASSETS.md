@@ -28,7 +28,8 @@ beside each one. Manifest and README copies are kept in `docs/assets/`.
 | Textures — leather | 2 |
 | **JPG originals** | **62** |
 | **WebP derivatives** | **62** |
-| Approved primary logo (PNG) | 1 |\n| **Manifest image rows** | **63** |
+| Approved primary logo (PNG) | 1 |
+| **Manifest image rows** | **63** |
 
 The original photography archive contains no logo artwork; the separately
 supplied approved primary logo is now integrated into the project.

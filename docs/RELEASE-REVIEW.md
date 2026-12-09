@@ -51,7 +51,7 @@ GitHub Actions CI was added and completed successfully on the public repository:
 - Production build: passed.
 
 A later workflow-only commit upgraded the GitHub Actions runtime versions.
-The latest CI run is recorded in the repository Actions history.
+The latest CI run, using the upgraded action versions, also passed: https://github.com/mohanad-ali-dev/ELVARO/actions/runs/48365219673
 
 The GitHub Pages deployment workflow is prepared but is manual-dispatch only.
 It has not been run; the Project Lead must first select **GitHub Actions** under
