@@ -54,10 +54,9 @@ npm run verify     # assets + unit tests + SSR render
 - 62 JPG originals, 62 WebP derivatives, 62 manifest rows;
 - 114 referenced files present;
 - product → image mapping;
-- approved logo presence.
+- approved logo presence (required).
 
-Current result: all catalogue/image checks pass. The approved logo is reported
-as **MISSING** (warning). See `docs/ASSETS.md`.
+Current result: all catalogue/image checks pass, including the approved primary logo. See `docs/ASSETS.md`.
 
 ### SSR render check
 

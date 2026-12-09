@@ -1,8 +1,14 @@
-export default function Logo({ tone = 'dark', tagline = true, className = '' }) {
+import { assetUrl } from '../../utils/assets.js'
+
+export default function Logo({ tone = 'dark', className = '' }) {
   return (
     <span className={`brand-logo brand-logo--${tone} ${className}`.trim()}>
-      <span className="brand-logo__word">ÉLVARO</span>
-      {tagline ? <span className="brand-logo__tagline">ELEVATE YOUR EVERYDAY.</span> : null}
+      <img
+        className="brand-logo__image"
+        src={assetUrl('/images/logo/elvaro-primary-gold-black.png')}
+        alt=""
+        aria-hidden="true"
+      />
     </span>
   )
 }

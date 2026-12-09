@@ -1,3 +1,4 @@
+import { assetUrl } from '../../utils/assets.js'
 import { useEffect } from 'react'
 
 const setMeta = (selector, attribute, value) => {
@@ -18,7 +19,7 @@ export default function SEO({ title, description, image = '/images/campaigns/her
     setMeta('meta[name="description"]', 'name', description)
     setMeta('meta[property="og:title"]', 'property', fullTitle)
     setMeta('meta[property="og:description"]', 'property', description)
-    setMeta('meta[property="og:image"]', 'property', image)
+    setMeta('meta[property="og:image"]', 'property', assetUrl(image))
     setMeta('meta[property="og:type"]', 'property', 'website')
     setMeta('meta[name="twitter:card"]', 'name', 'summary_large_image')
   }, [title, description, image])

@@ -27,7 +27,7 @@ copies are kept in `docs/assets/`.
 | Textures — leather | 2 |
 | **JPG originals** | **62** |
 | **WebP derivatives** | **62** |
-| **Manifest image rows** | **62** |
+| Approved primary logo (PNG) | 1 |\n| **Manifest image rows** | **63** |
 
 There is no video, 3D, model photography beyond the supplied campaigns, or
 additional logo artwork in the archive.
@@ -76,25 +76,19 @@ quality-preserving settings. Components use:
 
 Originals remain available as the fallback and as the archival copy.
 
-## Logo — unresolved supplied-asset gap
+## Logo — approved asset integrated
 
-The approved logo path from Phase 1 is:
+The project owner's supplied gold-and-black ÉLVARO logo is now integrated
+into the header and footer.
 
-```text
-images/logo/elvaro-primary-gold-black.png
-```
+- Repository asset: `public/images/logo/elvaro-primary-gold-black.png`
+- The repository copy is a display-optimized PNG based on the supplied artwork.
+- The supplied design, gold É monogram, ÉLVARO wordmark, black textured
+  background and tagline `ELEVATE YOUR EVERYDAY.` are retained.
+- The interim `public/favicon.svg` remains a compact letter mark; it is
+  separate from the primary logo artwork.
 
-**That file is not in the supplied archive.** The extracted `public/images/logo/`
-folder contains only `.gitkeep`. Consequently:
-
-- The header/footer use the typographic wordmark in
-  `src/components/common/Logo.jsx`.
-- The favicon is an interim `É` letter SVG (`public/favicon.svg`), not approved
-  brand artwork.
-- No logo was fabricated, traced, renamed from another file or downloaded.
-
-This is reported by `node scripts/verify-assets.mjs` as a warning and is the one
-outstanding supplied-asset issue. The rest of the asset checks pass.
+The automated asset verifier now treats the approved primary logo as required.
 
 ## Unused supplied images
 

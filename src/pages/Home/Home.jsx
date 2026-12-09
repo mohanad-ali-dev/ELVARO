@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { assetUrl } from '../../utils/assets.js'
 import SEO from '../../components/common/SEO.jsx'
 import { ArrowRightIcon } from '../../components/common/Icons.jsx'
 import CollectionCard from '../../components/collection/CollectionCard.jsx'
@@ -22,11 +23,11 @@ export default function Home() {
         <div className="home-hero__media">
           <picture>
             <source
-              srcSet="/images/campaigns/hero/banner-homepage-tailored-portrait.webp"
+              srcSet={assetUrl('/images/campaigns/hero/banner-homepage-tailored-portrait.webp')}
               type="image/webp"
             />
             <img
-              src="/images/campaigns/hero/banner-homepage-tailored-portrait.jpg"
+              src={assetUrl('/images/campaigns/hero/banner-homepage-tailored-portrait.jpg')}
               alt="A model in refined dark tailoring photographed in a warm stone interior"
               width="2048"
               height="1152"
@@ -107,11 +108,11 @@ export default function Home() {
         <div className="editorial-campaign__media">
           <picture>
             <source
-              srcSet="/images/campaigns/editorial/campaign-editorial-two-models-neutral-tailoring.webp"
+              srcSet={assetUrl('/images/campaigns/editorial/campaign-editorial-two-models-neutral-tailoring.webp')}
               type="image/webp"
             />
             <img
-              src="/images/campaigns/editorial/campaign-editorial-two-models-neutral-tailoring.jpg"
+              src={assetUrl('/images/campaigns/editorial/campaign-editorial-two-models-neutral-tailoring.jpg')}
               alt="Two models in neutral tailored looks standing in a sunlit stone colonnade"
               width="895"
               height="1120"
@@ -162,9 +163,9 @@ export default function Home() {
         <div className="container philosophy__grid">
           <div className="philosophy__media">
             <picture>
-              <source srcSet="/images/campaigns/lifestyle/brand-atelier-studio.webp" type="image/webp" />
+              <source srcSet={assetUrl('/images/campaigns/lifestyle/brand-atelier-studio.webp')} type="image/webp" />
               <img
-                src="/images/campaigns/lifestyle/brand-atelier-studio.jpg"
+                src={assetUrl('/images/campaigns/lifestyle/brand-atelier-studio.jpg')}
                 alt="A minimal atelier interior with a rail of tailored clothing"
                 width="895"
                 height="1120"

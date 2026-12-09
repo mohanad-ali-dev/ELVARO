@@ -1,3 +1,5 @@
+import { assetUrl } from '../utils/assets.js'
+
 const colors = {
   obsidian: { key: 'obsidian', name: 'Obsidian', hex: '#1C1C1B' },
   ivory: { key: 'ivory', name: 'Ivory', hex: '#F1EBDD' },
@@ -689,6 +691,11 @@ export const products = [
     relatedProductIds: ['p13', 'p14', 'p15'],
   },
 ]
+
+for (const product of products) {
+  product.image = assetUrl(product.image)
+  product.gallery = product.gallery.map((image) => ({ ...image, src: assetUrl(image.src) }))
+}
 
 export const productById = (id) => products.find((product) => product.id === id)
 export const productBySlug = (slug) => products.find((product) => product.slug === slug)

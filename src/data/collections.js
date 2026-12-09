@@ -1,3 +1,5 @@
+import { assetUrl } from '../utils/assets.js'
+
 export const collections = [
   {
     id: 'the-atelier',
@@ -64,6 +66,11 @@ export const collections = [
     productIds: ['p13', 'p14', 'p15', 'p16'],
   },
 ]
+
+for (const collection of collections) {
+  collection.image = assetUrl(collection.image)
+  collection.editorialImage = assetUrl(collection.editorialImage)
+}
 
 export const collectionById = (id) => collections.find((collection) => collection.id === id)
 export const collectionBySlug = (slug) => collections.find((collection) => collection.slug === slug)

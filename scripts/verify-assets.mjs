@@ -124,12 +124,7 @@ checkFile(heroImage.replace('.jpg', '.webp'), 'Homepage hero WebP')
 
 // 4. Logo verification
 const logoPath = '/images/logo/elvaro-primary-gold-black.png'
-const logoFound = checkFile(logoPath, 'Approved primary logo', false)
-if (!logoFound) {
-  warnings.push(
-    'APPROVED LOGO ABSENT: the supplied archive contains only images/logo/.gitkeep. The interface uses a typographic wordmark fallback and an interim letter-based favicon. No PNG/SVG logo has been fabricated or renamed.',
-  )
-}
+const logoFound = checkFile(logoPath, 'Approved primary logo')
 
 // 5. Archive manifest cross-check
 const manifestPath = path.join(root, 'docs/assets/ASSET-MANIFEST.csv')
@@ -176,6 +171,5 @@ if (failures.length) {
   process.exitCode = 1
 } else {
   console.log('\nAll catalogue, product image and mapping checks passed.')
-  if (!logoFound) console.log('One asset issue remains: the approved primary logo was not supplied in the archive.')
 }
 

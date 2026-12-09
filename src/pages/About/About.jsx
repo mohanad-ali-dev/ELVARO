@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { assetUrl } from '../../utils/assets.js'
 import SEO from '../../components/common/SEO.jsx'
 import Breadcrumbs from '../../components/common/Breadcrumbs.jsx'
 import { ArrowRightIcon } from '../../components/common/Icons.jsx'
@@ -35,9 +36,9 @@ export default function About() {
           </div>
           <div className="about-hero__media">
             <picture>
-              <source srcSet="/images/campaigns/lifestyle/brand-boutique-interior.webp" type="image/webp" />
+              <source srcSet={assetUrl('/images/campaigns/lifestyle/brand-boutique-interior.webp')} type="image/webp" />
               <img
-                src="/images/campaigns/lifestyle/brand-boutique-interior.jpg"
+                src={assetUrl('/images/campaigns/lifestyle/brand-boutique-interior.jpg')}
                 alt="A minimal boutique interior with tailored clothing on a rail"
                 width="895"
                 height="1120"
@@ -79,9 +80,9 @@ export default function About() {
 
       <section className="about-image-band" aria-label="ÉLVARO editorial">
         <picture>
-          <source srcSet="/images/campaigns/lifestyle/campaign-quiet-moment.webp" type="image/webp" />
+          <source srcSet={assetUrl('/images/campaigns/lifestyle/campaign-quiet-moment.webp')} type="image/webp" />
           <img
-            src="/images/campaigns/lifestyle/campaign-quiet-moment.jpg"
+            src={assetUrl('/images/campaigns/lifestyle/campaign-quiet-moment.jpg')}
             alt="A calm editorial portrait in a warm, minimal interior"
             width="895"
             height="1120"
@@ -149,9 +150,9 @@ export default function About() {
           </div>
           <div className="about-vision__media">
             <picture>
-              <source srcSet="/images/campaigns/lifestyle/brand-private-fitting-space.webp" type="image/webp" />
+              <source srcSet={assetUrl('/images/campaigns/lifestyle/brand-private-fitting-space.webp')} type="image/webp" />
               <img
-                src="/images/campaigns/lifestyle/brand-private-fitting-space.jpg"
+                src={assetUrl('/images/campaigns/lifestyle/brand-private-fitting-space.jpg')}
                 alt="A quiet fitting room with a mirror, tailored garments and a bench"
                 width="895"
                 height="1120"

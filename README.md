@@ -169,3 +169,14 @@ service area or business claim is represented.
 
 See [`docs/LIMITATIONS.md`](docs/LIMITATIONS.md) and
 [`docs/TESTING.md`](docs/TESTING.md) for verification scope and known gaps.
+
+
+## GitHub Pages deployment
+
+The repository includes a GitHub Actions workflow for manual deployment to
+GitHub Pages. In **Settings → Pages**, select **GitHub Actions** as the build
+and deployment source. Then open **Actions → Deploy GitHub Pages → Run workflow**.
+
+The deployment build uses the repository base path `/ELVARO/`, runs the full
+asset, unit and SSR verification suite, builds the production bundle, and adds
+a `404.html` fallback so client-side routes can load on GitHub Pages.
