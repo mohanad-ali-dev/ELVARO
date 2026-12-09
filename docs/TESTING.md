@@ -114,3 +114,11 @@ Fonts loaded: Playfair Display and Manrope from `public/fonts` (confirmed via
 
 These are verification gaps, not known functional defects. The known visual
 gap remains the approved supplied logo, which is absent from the project archive.
+
+
+## GitHub Actions verification
+
+The public repository's CI workflow completed successfully on 09 December 2026.
+It ran `npm ci`, asset verification, all 26 unit tests, all 33 SSR route checks,
+and the production build. The approved primary logo is now a required asset
+rather than a warning.

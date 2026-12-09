@@ -2,16 +2,17 @@
 
 ## Source
 
-All imagery was taken from the approved archive:
+Product, campaign and texture photography was taken from the approved archive:
 
 ```text
 ~/storage/downloads/ELVARO-Assets.zip
 ```
 
-No other archive, renamed duplicate or external stock library was used. The
-archive's folder structure is preserved under `public/images`. Original JPGs are
-kept, and a WebP derivative was generated beside each one. Manifest and README
-copies are kept in `docs/assets/`.
+The approved gold-and-black primary logo was supplied separately by the project
+owner and is integrated as a display-optimized PNG. No external stock library
+was used. The archive's photography folder structure is preserved under
+`public/images`. Original JPGs are kept, and a WebP derivative was generated
+beside each one. Manifest and README copies are kept in `docs/assets/`.
 
 ## Inventory
 
@@ -29,8 +30,8 @@ copies are kept in `docs/assets/`.
 | **WebP derivatives** | **62** |
 | Approved primary logo (PNG) | 1 |\n| **Manifest image rows** | **63** |
 
-There is no video, 3D, model photography beyond the supplied campaigns, or
-additional logo artwork in the archive.
+The original photography archive contains no logo artwork; the separately
+supplied approved primary logo is now integrated into the project.
 
 ## Product image mapping
 

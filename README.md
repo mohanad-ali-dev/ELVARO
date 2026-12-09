@@ -11,7 +11,7 @@ search, filters, wishlist, bag and demonstration checkout.
 - **Styling:** hand-written CSS design system (no UI framework)
 - **State:** React Context + LocalStorage
 - **Backend:** none — no payments, accounts, orders, emails or database
-- **Source assets:** supplied `ELVARO-Assets.zip` archive only
+- **Source assets:** supplied `ELVARO-Assets.zip` photography archive plus the separately supplied approved primary logo
 
 ---
 
@@ -98,7 +98,7 @@ Brand Philosophy → Newsletter → Footer.
 ```text
 ELVARO/
 ├─ public/
-│  ├─ images/            # supplied JPG originals + generated WebP siblings
+│  ├─ images/            # supplied JPGs, WebP derivatives and approved logo
 │  ├─ fonts/             # self-hosted Playfair Display + Manrope
 │  ├─ favicon.svg        # interim letter mark (not supplied artwork)
 │  └─ _redirects         # SPA fallback for static hosts
@@ -139,22 +139,21 @@ verified manufacturing specifications.
 
 ---
 
-## Assets and the logo gap
+## Assets and the primary logo
 
-All photography comes from the approved `~/storage/downloads/ELVARO-Assets.zip`.
-The archive contains **62 images** plus a manifest; their folder structure is
-preserved under `public/images`, with a generated `.webp` beside every `.jpg`.
-The originals and the manifest copy in `docs/assets/` are retained.
+All product, campaign and texture photography comes from the approved
+`~/storage/downloads/ELVARO-Assets.zip`. The archive contains **62 images**
+plus a manifest; the folder structure is preserved under `public/images`,
+with a generated `.webp` beside every `.jpg`.
 
-**The approved primary logo (`images/logo/elvaro-primary-gold-black.png`) is not
-present in the supplied archive.** The `images/logo/` folder contains only a
-`.gitkeep`. The interface therefore uses:
+The approved gold-and-black primary logo was supplied separately by the
+project owner and is now integrated into the header and footer:
 
-- a typographic `ÉLVARO` wordmark component, and
-- an interim `É` SVG favicon.
+`public/images/logo/elvaro-primary-gold-black.png`
 
-No logo artwork has been invented, renamed or substituted. This is the one
-unresolved supplied-asset issue. See [`docs/ASSETS.md`](docs/ASSETS.md).
+The repository copy is display-optimized from the supplied artwork. The
+interim `public/favicon.svg` remains a compact letter mark. See
+[`docs/ASSETS.md`](docs/ASSETS.md) for the complete inventory.
 
 ---
 

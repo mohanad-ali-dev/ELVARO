@@ -33,14 +33,34 @@ Scope: Programmatic correction pass on the Phase 2 source archive.
   successful build and 33-route SSR results remain historical implementation
   evidence, not independently repeated post-fix results.
 
+## GitHub release follow-up — 09 December 2026
+
+The project owner supplied the approved primary logo separately from the
+original photography archive. It is now integrated into the header and footer
+at `public/images/logo/elvaro-primary-gold-black.png`.
+
+GitHub Actions CI was added and completed successfully on the public repository:
+
+- Commit: `e5a42bc4ccd945aa7f19d29bea880a71ee43fbeb`
+- Run: https://github.com/mohanad-ali-dev/ELVARO/actions/runs/48364780358
+- `npm ci`: passed.
+- Asset verification: passed; 16 products, 4 collections, 62 JPG originals,
+  62 WebP derivatives, 63 manifest image rows, and approved logo found.
+- Unit tests: 26 passed, 0 failed.
+- SSR route checks: 33 passed, 0 failed.
+- Production build: passed.
+
+A later workflow-only commit upgraded the GitHub Actions runtime versions.
+The latest CI run is recorded in the repository Actions history.
+
+The GitHub Pages deployment workflow is prepared but is manual-dispatch only.
+It has not been run; the Project Lead must first select **GitHub Actions** under
+Settings → Pages, then trigger **Deploy GitHub Pages** from the Actions tab.
+
 ## Remaining release items
 
-- The approved primary logo file
-  `public/images/logo/elvaro-primary-gold-black.png` is not present in the
-  uploaded project archive. The existing typographic wordmark and interim
-  favicon remain fallbacks; no replacement artwork was fabricated.
-- Run `npm ci`, `npm run build`, and `npm run verify` in the project environment
-  with network access before deploying the corrected source.
+- The approved primary logo is now integrated; the interim letter favicon remains.
+- Enable GitHub Pages with the GitHub Actions source and run the prepared deployment workflow.
 - Complete the Project Lead's visual review and final Phase 2 acceptance.
 
 This document records the correction pass only. It does not declare Phase 2
