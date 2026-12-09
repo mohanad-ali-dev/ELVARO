@@ -1,0 +1,46 @@
+:root {
+  /* Approved ÉLVARO palette */
+  --obsidian: #171717;
+  --ivory: #f3efe7;
+  --gold: #b99a69;
+  --stone: #cfc7ba;
+  --espresso: #493b32;
+  --olive: #777765;
+
+  /* Neutral derivatives */
+  --ivory-soft: #f7f4ed;
+  --ivory-deep: #ece6da;
+  --stone-soft: #e5dfd3;
+  --ink-soft: #2c2b28;
+  --muted: #5f5a51;
+  --muted-light: #6a6459;
+  --gold-ink: #7d6035;
+  --olive-ink: #61614f;
+  --line: rgba(23, 23, 23, 0.14);
+  --line-strong: rgba(23, 23, 23, 0.3);
+  --line-light: rgba(243, 239, 231, 0.22);
+  --error: #8a3d31;
+  --success: #4f5d43;
+
+  --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Manrope', 'Helvetica Neue', Arial, sans-serif;
+
+  --container: 1280px;
+  --container-wide: 1480px;
+  --gutter: clamp(20px, 4vw, 58px);
+  --section: clamp(76px, 10vw, 146px);
+  --header-height: 82px;
+  --announcement-height: 32px;
+
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --fs-hero: clamp(3.35rem, 8.6vw, 8rem);
+  --fs-display: clamp(2.4rem, 4.6vw, 4.3rem);
+  --fs-page-title: clamp(2.7rem, 5.4vw, 5rem);
+  --fs-h2: clamp(1.9rem, 3.1vw, 3rem);
+  --fs-h3: clamp(1.15rem, 1.45vw, 1.4rem);
+  --fs-body: 0.95rem;
+  --fs-small: 0.82rem;
+  --fs-label: 0.67rem;
+}
