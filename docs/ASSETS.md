@@ -22,14 +22,16 @@ beside each one. Manifest and README copies are kept in `docs/assets/`.
 | Campaign — hero | 4 |
 | Campaign — lifestyle | 16 |
 | Product photography | 16 |
+| Product hover JPG images | 16 |
+| Product hover WebP derivatives | 16 |
 | Textures — backgrounds | 4 |
 | Textures — details | 5 |
 | Textures — fabrics | 5 |
 | Textures — leather | 2 |
-| **JPG originals** | **62** |
-| **WebP derivatives** | **62** |
+| **JPG originals** | **78** |
+| **WebP derivatives** | **78** |
 | Approved primary logo (PNG) | 1 |
-| **Manifest image rows** | **63** |
+| **Manifest image rows** | **95** |
 
 The original photography archive contains no logo artwork; the separately
 supplied approved primary logo is now integrated into the project.
@@ -63,6 +65,51 @@ for the **Relaxed Tailored Shirt**, so it is used for that product even though
 the product belongs to The Atelier collection. It was not renamed, duplicated or
 moved. This is a naming/location mismatch in the supplied library, not a missing
 image.
+
+## Product hover images
+
+Sixteen secondary hover images were supplied separately in
+`~/storage/shared/Download/ELVARO-hover-assets.zip`. They are used only on
+product-card hover (via the explicit `hoverImage` field on each product) and
+do not replace the primary product photography.
+
+The filenames inside the supplied archive did not match the actual visual
+content of the images, so the existing files were renamed (without
+recompressing or regenerating their contents) so each filename matches the
+product it actually depicts. They follow the existing collection directory and
+filename conventions:
+
+- The Atelier: `atelier/the-atelier-<product-slug>-hover.jpg`
+- Everyday Form: `everyday-form/everyday-form-<product-slug>-hover.jpg`
+- After Hours: `after-hours/after-hours-<product-slug>-hover.jpg`
+- The Objects: `objects/objects-<product-slug>-hover.jpg`
+
+Each image is `1408x1760` with a same-name `.webp` sibling. All 16 hover JPGs
+and 16 hover WebP derivatives are listed in the asset manifest.
+
+| Product slug | Hover image |
+| --- | --- |
+| `structured-blazer` | `products/atelier/the-atelier-structured-blazer-hover.jpg` |
+| `tailored-wide-leg-trousers` | `products/atelier/the-atelier-tailored-wide-leg-trousers-hover.jpg` |
+| `double-breasted-vest` | `products/atelier/the-atelier-double-breasted-vest-hover.jpg` |
+| `relaxed-tailored-shirt` | `products/atelier/the-atelier-relaxed-tailored-shirt-hover.jpg` |
+| `premium-cotton-tee` | `products/everyday-form/everyday-form-premium-cotton-tee-hover.jpg` |
+| `cashmere-blend-sweater` | `products/everyday-form/everyday-form-cashmere-blend-sweater-hover.jpg` |
+| `relaxed-linen-shirt` | `products/everyday-form/everyday-form-relaxed-linen-shirt-hover.jpg` |
+| `straight-leg-denim` | `products/everyday-form/everyday-form-straight-leg-denim-hover.jpg` |
+| `satin-evening-dress` | `products/after-hours/after-hours-satin-evening-dress-hover.jpg` |
+| `sculpted-black-gown` | `products/after-hours/after-hours-sculpted-black-gown-hover.jpg` |
+| `evening-tailored-suit` | `products/after-hours/after-hours-evening-tailored-suit-hover.jpg` |
+| `draped-occasion-top` | `products/after-hours/after-hours-draped-occasion-top-hover.jpg` |
+| `structured-leather-bag` | `products/objects/objects-structured-leather-bag-hover.jpg` |
+| `minimal-leather-belt` | `products/objects/objects-minimal-leather-belt-hover.jpg` |
+| `sculpted-sunglasses` | `products/objects/objects-sculpted-sunglasses-hover.jpg` |
+| `leather-card-holder` | `products/objects/objects-leather-card-holder-hover.jpg` |
+
+The Relaxed Tailored Shirt belongs to The Atelier, so its hover image is stored
+under `atelier/` with the `the-atelier-` prefix; its primary image remains at
+the supplied archive path `everyday-form/everyday-form-relaxed-tailored-shirt.jpg`
+as noted above.
 
 ## WebP derivatives
 
