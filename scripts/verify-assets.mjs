@@ -234,7 +234,7 @@ for (const collection of collections) {
 }
 
 // 3. Campaign references used in source
-const heroImage = '/images/campaigns/hero/banner-homepage-tailored-portrait.jpg'
+const heroImage = '/images/campaigns/hero/banner-homepage-campaign-ivory-tailoring.jpg'
 checkFile(heroImage, 'Homepage hero')
 checkFile(heroImage.replace('.jpg', '.webp'), 'Homepage hero WebP')
 
@@ -313,7 +313,7 @@ console.log(`- Product hero images unique: ${images.size}`)
 console.log(`- Product hover images unique: ${hoverImages.size}`)
 console.log(`- Hover JPG assets on disk: ${actualHoverJpgs.length}`)
 console.log(`- Hover WebP assets on disk: ${actualHoverWebps.length}`)
-console.log(`- JPG originals: ${jpgCount}`)
+console.log(`- JPG images: ${jpgCount}`)
 console.log(`- WebP derivatives: ${webpCount}`)
 console.log(`- Manifest image rows: ${manifestRows}`)
 console.log(`- Manifest hover rows: ${manifestHoverRows}`)

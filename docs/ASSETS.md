@@ -14,12 +14,26 @@ was used. The archive's photography folder structure is preserved under
 `public/images`. Original JPGs are kept, and a WebP derivative was generated
 beside each one. Manifest and README copies are kept in `docs/assets/`.
 
+## Homepage hero
+
+The approved homepage campaign image was supplied separately at
+`~/storage/downloads/new_hero.png` (1672×941 PNG, 2.6 MB). The original file
+remains untouched outside the repository. High-quality JPG and WebP derivatives
+were added to `public/images/campaigns/hero/`:
+
+- `banner-homepage-campaign-ivory-tailoring.jpg` (1672×941, 444 KB)
+- `banner-homepage-campaign-ivory-tailoring.webp` (1672×941, 284 KB)
+
+The homepage Hero uses the WebP source with the JPG fallback and preserves the
+image's 1672:941 aspect ratio. The previous homepage Hero assets remain in the
+asset library and are still used for social-preview metadata.
+
 ## Inventory
 
 | Group | Count |
 | --- | --- |
 | Campaign — editorial | 10 |
-| Campaign — hero | 4 |
+| Campaign — hero | 5 |
 | Campaign — lifestyle | 16 |
 | Product photography | 16 |
 | Product hover JPG images | 16 |
@@ -28,10 +42,10 @@ beside each one. Manifest and README copies are kept in `docs/assets/`.
 | Textures — details | 5 |
 | Textures — fabrics | 5 |
 | Textures — leather | 2 |
-| **JPG originals** | **78** |
-| **WebP derivatives** | **78** |
+| **JPG images (originals / derived fallbacks)** | **79** |
+| **WebP derivatives** | **79** |
 | Approved primary logo (PNG) | 1 |
-| **Manifest image rows** | **95** |
+| **Manifest image rows** | **96** |
 
 The original photography archive contains no logo artwork; the separately
 supplied approved primary logo is now integrated into the project.
