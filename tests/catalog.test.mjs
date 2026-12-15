@@ -165,6 +165,45 @@ test('related products are valid and never self-referential', () => {
   }
 })
 
+test('every product has an explicit hover image independent of its gallery', () => {
+  const expected = {
+    'structured-blazer': '/images/products/atelier/the-atelier-structured-blazer-hover.jpg',
+    'tailored-wide-leg-trousers':
+      '/images/products/atelier/the-atelier-tailored-wide-leg-trousers-hover.jpg',
+    'double-breasted-vest': '/images/products/atelier/the-atelier-double-breasted-vest-hover.jpg',
+    'relaxed-tailored-shirt':
+      '/images/products/atelier/the-atelier-relaxed-tailored-shirt-hover.jpg',
+    'premium-cotton-tee':
+      '/images/products/everyday-form/everyday-form-premium-cotton-tee-hover.jpg',
+    'cashmere-blend-sweater':
+      '/images/products/everyday-form/everyday-form-cashmere-blend-sweater-hover.jpg',
+    'relaxed-linen-shirt':
+      '/images/products/everyday-form/everyday-form-relaxed-linen-shirt-hover.jpg',
+    'straight-leg-denim':
+      '/images/products/everyday-form/everyday-form-straight-leg-denim-hover.jpg',
+    'satin-evening-dress': '/images/products/after-hours/after-hours-satin-evening-dress-hover.jpg',
+    'sculpted-black-gown': '/images/products/after-hours/after-hours-sculpted-black-gown-hover.jpg',
+    'evening-tailored-suit':
+      '/images/products/after-hours/after-hours-evening-tailored-suit-hover.jpg',
+    'draped-occasion-top':
+      '/images/products/after-hours/after-hours-draped-occasion-top-hover.jpg',
+    'structured-leather-bag': '/images/products/objects/objects-structured-leather-bag-hover.jpg',
+    'minimal-leather-belt': '/images/products/objects/objects-minimal-leather-belt-hover.jpg',
+    'sculpted-sunglasses': '/images/products/objects/objects-sculpted-sunglasses-hover.jpg',
+    'leather-card-holder': '/images/products/objects/objects-leather-card-holder-hover.jpg',
+  }
+  assert.equal(Object.keys(expected).length, 16)
+  for (const product of products) {
+    assert.equal(product.hoverImage, expected[product.slug], product.name)
+    assert.notEqual(product.hoverImage, product.image, product.name)
+    assert.ok(
+      !product.gallery.some((image) => image.src === product.hoverImage),
+      `${product.name} hover image must not come from gallery`,
+    )
+  }
+  assert.equal(new Set(products.map((product) => product.hoverImage)).size, 16)
+})
+
 test('all product copy and specifications are populated', () => {
   for (const product of products) {
     assert.ok(product.shortDescription.length > 20)

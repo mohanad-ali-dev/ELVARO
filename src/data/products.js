@@ -40,6 +40,7 @@ export const products = [
     colors: [colors.obsidian],
     sizes: clothingSizes,
     image: '/images/products/atelier/the-atelier-structured-blazer.jpg',
+    hoverImage: '/images/products/atelier/the-atelier-structured-blazer-hover.jpg',
     imageAlt: 'A black single-breasted structured blazer photographed on an ivory background',
     gallery: [
       {
@@ -82,6 +83,7 @@ export const products = [
     colors: [colors.obsidian],
     sizes: clothingSizes,
     image: '/images/products/atelier/the-atelier-tailored-wide-leg-trousers.jpg',
+    hoverImage: '/images/products/atelier/the-atelier-tailored-wide-leg-trousers-hover.jpg',
     imageAlt: 'Black tailored wide-leg trousers with a pleated front on an ivory background',
     gallery: [
       {
@@ -124,6 +126,7 @@ export const products = [
     colors: [colors.obsidian],
     sizes: clothingSizes,
     image: '/images/products/atelier/the-atelier-double-breasted-vest.jpg',
+    hoverImage: '/images/products/atelier/the-atelier-double-breasted-vest-hover.jpg',
     imageAlt: 'A black double-breasted tailored vest on an ivory background',
     gallery: [
       {
@@ -166,6 +169,7 @@ export const products = [
     colors: [colors.ivory],
     sizes: clothingSizes,
     image: '/images/products/everyday-form/everyday-form-relaxed-tailored-shirt.jpg',
+    hoverImage: '/images/products/atelier/the-atelier-relaxed-tailored-shirt-hover.jpg',
     imageAlt: 'An ivory relaxed tailored shirt with a point collar on an ivory background',
     gallery: [
       {
@@ -208,6 +212,7 @@ export const products = [
     colors: [colors.ivory],
     sizes: clothingSizes,
     image: '/images/products/everyday-form/everyday-form-premium-cotton-tee.jpg',
+    hoverImage: '/images/products/everyday-form/everyday-form-premium-cotton-tee-hover.jpg',
     imageAlt: 'A plain ivory premium cotton T-shirt on an ivory background',
     gallery: [
       {
@@ -250,6 +255,7 @@ export const products = [
     colors: [colors.oat],
     sizes: clothingSizes,
     image: '/images/products/everyday-form/everyday-form-cashmere-blend-sweater.jpg',
+    hoverImage: '/images/products/everyday-form/everyday-form-cashmere-blend-sweater-hover.jpg',
     imageAlt: 'A soft oat-coloured cashmere-blend sweater on an ivory background',
     gallery: [
       {
@@ -292,6 +298,7 @@ export const products = [
     colors: [colors.natural],
     sizes: clothingSizes,
     image: '/images/products/everyday-form/everyday-form-relaxed-linen-shirt.jpg',
+    hoverImage: '/images/products/everyday-form/everyday-form-relaxed-linen-shirt-hover.jpg',
     imageAlt: 'A natural-coloured relaxed linen shirt on an ivory background',
     gallery: [
       {
@@ -334,6 +341,7 @@ export const products = [
     colors: [colors.indigo],
     sizes: clothingSizes,
     image: '/images/products/everyday-form/everyday-form-straight-leg-denim.jpg',
+    hoverImage: '/images/products/everyday-form/everyday-form-straight-leg-denim-hover.jpg',
     imageAlt: 'Deep indigo straight-leg denim jeans on an ivory background',
     gallery: [
       {
@@ -376,6 +384,7 @@ export const products = [
     colors: [colors.champagne],
     sizes: clothingSizes,
     image: '/images/products/after-hours/after-hours-satin-evening-dress.jpg',
+    hoverImage: '/images/products/after-hours/after-hours-satin-evening-dress-hover.jpg',
     imageAlt: 'A champagne satin bias-cut evening dress on an ivory background',
     gallery: [
       {
@@ -418,6 +427,7 @@ export const products = [
     colors: [colors.obsidian],
     sizes: clothingSizes,
     image: '/images/products/after-hours/after-hours-sculpted-black-gown.jpg',
+    hoverImage: '/images/products/after-hours/after-hours-sculpted-black-gown-hover.jpg',
     imageAlt: 'A sculpted black evening gown with an asymmetric neckline on an ivory background',
     gallery: [
       {
@@ -460,6 +470,7 @@ export const products = [
     colors: [colors.obsidian],
     sizes: clothingSizes,
     image: '/images/products/after-hours/after-hours-evening-tailored-suit.jpg',
+    hoverImage: '/images/products/after-hours/after-hours-evening-tailored-suit-hover.jpg',
     imageAlt: 'A black evening tailored suit with a single-breasted jacket on an ivory background',
     gallery: [
       {
@@ -502,6 +513,7 @@ export const products = [
     colors: [colors.champagne],
     sizes: clothingSizes,
     image: '/images/products/after-hours/after-hours-draped-occasion-top.jpg',
+    hoverImage: '/images/products/after-hours/after-hours-draped-occasion-top-hover.jpg',
     imageAlt: 'A champagne satin one-shoulder draped top on an ivory background',
     gallery: [
       {
@@ -544,6 +556,7 @@ export const products = [
     colors: [colors.obsidian, colors.espresso],
     sizes: accessorySizes,
     image: '/images/products/objects/objects-structured-leather-bag.jpg',
+    hoverImage: '/images/products/objects/objects-structured-leather-bag-hover.jpg',
     imageAlt: 'A structured black leather top-handle bag on an ivory background',
     gallery: [
       {
@@ -586,6 +599,7 @@ export const products = [
     colors: [colors.obsidian, colors.espresso],
     sizes: accessorySizes,
     image: '/images/products/objects/objects-minimal-leather-belt.jpg',
+    hoverImage: '/images/products/objects/objects-minimal-leather-belt-hover.jpg',
     imageAlt: 'A black minimal leather belt with a gold-tone buckle on an ivory background',
     gallery: [
       {
@@ -628,6 +642,7 @@ export const products = [
     colors: [colors.obsidian],
     sizes: accessorySizes,
     image: '/images/products/objects/objects-sculpted-sunglasses.jpg',
+    hoverImage: '/images/products/objects/objects-sculpted-sunglasses-hover.jpg',
     imageAlt: 'Black sculpted sunglasses with smoked lenses on an ivory background',
     gallery: [
       {
@@ -670,6 +685,7 @@ export const products = [
     colors: [colors.obsidian, colors.espresso],
     sizes: accessorySizes,
     image: '/images/products/objects/objects-leather-card-holder.jpg',
+    hoverImage: '/images/products/objects/objects-leather-card-holder-hover.jpg',
     imageAlt: 'A black leather card holder on an ivory background',
     gallery: [
       {
@@ -694,6 +710,7 @@ export const products = [
 
 for (const product of products) {
   product.image = assetUrl(product.image)
+  if (product.hoverImage) product.hoverImage = assetUrl(product.hoverImage)
   product.gallery = product.gallery.map((image) => ({ ...image, src: assetUrl(image.src) }))
 }
 

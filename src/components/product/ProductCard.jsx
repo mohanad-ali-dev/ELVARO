@@ -8,7 +8,7 @@ export default function ProductCard({ product, priority = false, compact = false
   const { toggleWish, isWishlisted } = useStore()
   const collection = collectionById(product.collectionId)
   const saved = isWishlisted(product.id)
-  const altImage = product.gallery?.[2]?.src
+  const hoverImage = product.hoverImage ?? null
   const wishlistSize = product.sizes.includes('One Size') ? 'One Size' : null
 
   return (
@@ -27,15 +27,15 @@ export default function ProductCard({ product, priority = false, compact = false
               fetchPriority={priority ? 'high' : undefined}
             />
           </picture>
-          {altImage ? (
+          {hoverImage ? (
             <picture>
-              <source srcSet={altImage.replace('.jpg', '.webp')} type="image/webp" />
+              <source srcSet={hoverImage.replace('.jpg', '.webp')} type="image/webp" />
               <img
                 className="product-card__image product-card__image--alt"
-                src={altImage}
+                src={hoverImage}
                 alt=""
-                width="895"
-                height="1120"
+                width="1408"
+                height="1760"
                 loading="lazy"
                 aria-hidden="true"
               />
