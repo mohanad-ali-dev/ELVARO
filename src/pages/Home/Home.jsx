@@ -23,14 +23,16 @@ export default function Home() {
         <div className="home-hero__media">
           <picture>
             <source
-              srcSet={assetUrl('/images/campaigns/hero/banner-homepage-tailored-portrait.webp')}
+              srcSet={assetUrl(
+                '/images/campaigns/hero/banner-homepage-campaign-ivory-tailoring.webp',
+              )}
               type="image/webp"
             />
             <img
-              src={assetUrl('/images/campaigns/hero/banner-homepage-tailored-portrait.jpg')}
-              alt="A model in refined dark tailoring photographed in a warm stone interior"
-              width="2048"
-              height="1152"
+              src={assetUrl('/images/campaigns/hero/banner-homepage-campaign-ivory-tailoring.jpg')}
+              alt="A model in ivory tailoring with a black leather bag on sunlit stone steps"
+              width="1672"
+              height="941"
               fetchPriority="high"
             />
           </picture>
